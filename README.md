@@ -3,7 +3,7 @@ Eu sou o (Wellington)! -
 Estudante de Desenvolvimento de Sistemas - 
 Focado em Python, HTML e CSS - - 
 Preparando-se para o mercado de tecnologia 
-Contato: oliveeiradearaujowellington@gmail.com
+Contato: oliveiradearaujowellington@gmail.com
 ## 
 Tecnologias que estudo 
 <div style="display: inline_block"><br> 
